@@ -1,0 +1,24 @@
+id,claim,disposition,source,qualification
+27B-01,Firmware 14.22,Supported,PS5-System.jpg; PS5-System-REDACTED.png,Console information shows 26.07-14.22.00.00-00.00.00.0.1; status text agrees.
+27B-02,Physical model CFI-1116A,Unresolved,Operator report,No physical model label supplied in audited bundle.
+27B-03,Remote Play connected,Supported with qualification,PS5-System.jpg; operator status text,Connection notification and menu captures; no independent session recreation.
+27B-04,Automatic firmware download and install disabled,Supported,PS5-UpdateSettings.jpg,Both switches shown off at time of capture; not proof against future manual updates.
+27B-05,"Cookies, JavaScript and tracking prevention enabled",Supported,01-BrowserSettings.jpg,All three switches shown on; does not establish runtime settings beyond this UI.
+27B-06,Official Sony guide loads,Unresolved,02-UsersGuide.jpg,Third-party page in guide context; official guide not shown.
+27B-07,External HTML renders,Supported with qualification,03-HTML-Baseline.jpg,Screenshot shows external example-page content; URL and navigation provenance operator-supplied.
+27B-08,Legacy HTML5Test 338/555,Supported,04-HTML5-Compatibility.jpg,Displayed score; legacy test notice states no updates since 2016.
+27B-09,HTML5Test.co 363/588,Supported,05-Modern-HTML5.jpg,Displayed score and PS5 identification; exact benchmark revision unrecorded.
+27B-10,JavaScript runtime executes,Supported with qualification,04-HTML5-Compatibility.jpg; 05-Modern-HTML5.jpg,Consistent with displayed dynamic benchmark results; no independent execution trace.
+27B-11,2D graphics category 24/25,Supported,06.1-MissingFeatures.jpg,Category score; no matched solid-pixel fixture result.
+27B-12,OffscreenCanvas benchmark negative,Supported,06-MissingFeatures(1).jpg,API and 2D/3D support rows report No; category 2/3 is not API support.
+27B-13,IndexedDB benchmark negative,Supported,06-MissingFeatures(1).jpg,IndexedDB row reports No.
+27B-14,WebAssembly benchmark negative,Supported,06.2-MissingFeatures.jpg,Web Assembly row reports No; category 0/1.
+27B-15,WebGL/WebGL2/WebGPU benchmark negatives,Supported,06.1-MissingFeatures.jpg,Individual rows report No in tested context.
+27B-16,WebRTC and Service Workers benchmark negatives,Supported,06-MissingFeatures(1).jpg,Individual rows report No.
+27B-17,Web Audio API benchmark negative,Supported,06-MissingFeatures.jpg,Individual row reports No.
+27B-18,Security category 26/32,Supported,06.2-MissingFeatures.jpg; 06-MissingFeatures(2).jpg,Compatibility category only; no security assurance inference.
+27B-19,Desktop 64 observations all pass,Supported with qualification,REGRESSION-TEST-RESULTS.json,64 unique browser/run/test triples; 16 comparison entries reconcile; no raw fixture bytes or logs.
+27B-20,Three cross-environment benchmark differences,Supported with qualification,PHASE-27A-DESKTOP-RETAIL-COMPARISON.md; retail captures; regression JSON,"Different methodologies; 3 indicative differences, 1 contextual overlap, 12 unmatched, 0 exact matched comparisons."
+27B-21,Source-to-retail binary equivalence,Unresolved,Phase 26D and Phase 27A reports,No authenticated mapping supplied.
+27B-22,New vulnerability or jailbreak demonstrated,Not established,Audited evidence set,No such demonstration in evidence; no inference from missing or present APIs.
+27B-23,Phase 26D statement that desktop results were not supplied,Historical scope clarified,Phase 26D report; subsequently supplied regression JSON,True for Phase 26D scope; superseded for documentary comparison in 27A/27B. Preserve original.

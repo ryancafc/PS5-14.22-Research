@@ -1,0 +1,959 @@
+{
+  "schema_version": 1,
+  "suite": "local browser standards baseline",
+  "fixture_sha256": {
+    "index.html": "eb6d600976ee241ef474b38f57e50201f5b974111d2e181dd0feb586dfec5a81",
+    "bench.js": "cc5112b0717562517eac60a567615282dab880c779124cb1809cfe3dadb45c80",
+    "worker.js": "17fd921b14e66a4aa9c2b23c33d22174abbc3f85e57ae7e6d4867f6f4b45f793",
+    "icon.svg": "538ccddd81ab6af8d32eb92132f267c106ca3f9676f6a19ce0ea97968a6a125e"
+  },
+  "totals": {
+    "pass": 64
+  },
+  "browsers": [
+    {
+      "suite": "local browser standards baseline",
+      "schema_version": 1,
+      "browser": "firefox",
+      "browser_version": "161.0",
+      "engine_version": "Gecko 161.0 (browser release)",
+      "os": "Windows-10-10.0.26300-SP0",
+      "runtime": "3.11.9",
+      "profile_mode": "new disposable profile per run",
+      "display_mode": "headless",
+      "fixture_origin": "HTTP loopback only; no external fixture resources",
+      "fixture_sha256": {
+        "index.html": "eb6d600976ee241ef474b38f57e50201f5b974111d2e181dd0feb586dfec5a81",
+        "bench.js": "cc5112b0717562517eac60a567615282dab880c779124cb1809cfe3dadb45c80",
+        "worker.js": "17fd921b14e66a4aa9c2b23c33d22174abbc3f85e57ae7e6d4867f6f4b45f793",
+        "icon.svg": "538ccddd81ab6af8d32eb92132f267c106ca3f9676f6a19ce0ea97968a6a125e"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "started_utc": "2026-11-30T21:30:17.352698+00:00",
+          "elapsed_ms": 2203,
+          "log": "firefox-results-run1.log",
+          "environment": {
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+            "platform": "Win32",
+            "language": "en-GB",
+            "secure_context": true,
+            "viewport_css": [
+              1366,
+              683
+            ],
+            "device_pixel_ratio": 1,
+            "hardware_concurrency": 16
+          },
+          "tests": [
+            {
+              "id": "B01",
+              "title": "DOM template clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B02",
+              "title": "DOM dataset round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B03",
+              "title": "UTF-8 round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B04",
+              "title": "Structured clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B05",
+              "title": "Stable array sort",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B06",
+              "title": "URL search parameter decoding",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B07",
+              "title": "CSS Grid sizing",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B08",
+              "title": "Canvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B09",
+              "title": "OffscreenCanvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B10",
+              "title": "Web Crypto SHA-256 test vector",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B11",
+              "title": "Dedicated worker message",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B12",
+              "title": "Same-origin JSON fetch",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B13",
+              "title": "Fresh-profile local storage",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B14",
+              "title": "IndexedDB read and write",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B15",
+              "title": "Explicit locale number format",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B16",
+              "title": "WebAssembly empty module validation",
+              "status": "pass",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "started_utc": "2026-11-30T21:30:19.547626+00:00",
+          "elapsed_ms": 2031,
+          "log": "firefox-results-run2.log",
+          "environment": {
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+            "platform": "Win32",
+            "language": "en-GB",
+            "secure_context": true,
+            "viewport_css": [
+              1366,
+              683
+            ],
+            "device_pixel_ratio": 1,
+            "hardware_concurrency": 16
+          },
+          "tests": [
+            {
+              "id": "B01",
+              "title": "DOM template clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B02",
+              "title": "DOM dataset round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B03",
+              "title": "UTF-8 round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B04",
+              "title": "Structured clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B05",
+              "title": "Stable array sort",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B06",
+              "title": "URL search parameter decoding",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B07",
+              "title": "CSS Grid sizing",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B08",
+              "title": "Canvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B09",
+              "title": "OffscreenCanvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B10",
+              "title": "Web Crypto SHA-256 test vector",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B11",
+              "title": "Dedicated worker message",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B12",
+              "title": "Same-origin JSON fetch",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B13",
+              "title": "Fresh-profile local storage",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B14",
+              "title": "IndexedDB read and write",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B15",
+              "title": "Explicit locale number format",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B16",
+              "title": "WebAssembly empty module validation",
+              "status": "pass",
+              "detail": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "suite": "local browser standards baseline",
+      "schema_version": 1,
+      "browser": "epiphany",
+      "browser_version": "49.2-3ubuntu1",
+      "engine_version": "WebKitGTK 2.52.6-0ubuntu0.26.04.2",
+      "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "runtime": "3.14.4",
+      "profile_mode": "new disposable profile per run",
+      "display_mode": "Xvfb with private session bus",
+      "fixture_origin": "HTTP loopback only; no external fixture resources",
+      "fixture_sha256": {
+        "index.html": "eb6d600976ee241ef474b38f57e50201f5b974111d2e181dd0feb586dfec5a81",
+        "bench.js": "cc5112b0717562517eac60a567615282dab880c779124cb1809cfe3dadb45c80",
+        "worker.js": "17fd921b14e66a4aa9c2b23c33d22174abbc3f85e57ae7e6d4867f6f4b45f793",
+        "icon.svg": "538ccddd81ab6af8d32eb92132f267c106ca3f9676f6a19ce0ea97968a6a125e"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "started_utc": "2026-11-30T21:33:59.358241+00:00",
+          "elapsed_ms": 10027,
+          "log": "webkit-final-run1.log",
+          "environment": {
+            "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/60.5 Safari/605.1.15",
+            "platform": "Linux x86_64",
+            "language": "en",
+            "secure_context": true,
+            "viewport_css": [
+              1014,
+              712
+            ],
+            "device_pixel_ratio": 1,
+            "hardware_concurrency": 8
+          },
+          "tests": [
+            {
+              "id": "B01",
+              "title": "DOM template clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B02",
+              "title": "DOM dataset round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B03",
+              "title": "UTF-8 round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B04",
+              "title": "Structured clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B05",
+              "title": "Stable array sort",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B06",
+              "title": "URL search parameter decoding",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B07",
+              "title": "CSS Grid sizing",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B08",
+              "title": "Canvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B09",
+              "title": "OffscreenCanvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B10",
+              "title": "Web Crypto SHA-256 test vector",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B11",
+              "title": "Dedicated worker message",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B12",
+              "title": "Same-origin JSON fetch",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B13",
+              "title": "Fresh-profile local storage",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B14",
+              "title": "IndexedDB read and write",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B15",
+              "title": "Explicit locale number format",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B16",
+              "title": "WebAssembly empty module validation",
+              "status": "pass",
+              "detail": ""
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "started_utc": "2026-11-30T21:34:09.386995+00:00",
+          "elapsed_ms": 1662,
+          "log": "webkit-final-run2.log",
+          "environment": {
+            "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/60.5 Safari/605.1.15",
+            "platform": "Linux x86_64",
+            "language": "en",
+            "secure_context": true,
+            "viewport_css": [
+              1014,
+              712
+            ],
+            "device_pixel_ratio": 1,
+            "hardware_concurrency": 8
+          },
+          "tests": [
+            {
+              "id": "B01",
+              "title": "DOM template clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B02",
+              "title": "DOM dataset round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B03",
+              "title": "UTF-8 round trip",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B04",
+              "title": "Structured clone",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B05",
+              "title": "Stable array sort",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B06",
+              "title": "URL search parameter decoding",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B07",
+              "title": "CSS Grid sizing",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B08",
+              "title": "Canvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B09",
+              "title": "OffscreenCanvas 2D solid pixel",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B10",
+              "title": "Web Crypto SHA-256 test vector",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B11",
+              "title": "Dedicated worker message",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B12",
+              "title": "Same-origin JSON fetch",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B13",
+              "title": "Fresh-profile local storage",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B14",
+              "title": "IndexedDB read and write",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B15",
+              "title": "Explicit locale number format",
+              "status": "pass",
+              "detail": ""
+            },
+            {
+              "id": "B16",
+              "title": "WebAssembly empty module validation",
+              "status": "pass",
+              "detail": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "B01": {
+      "title": "DOM template clone",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B02": {
+      "title": "DOM dataset round trip",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B03": {
+      "title": "UTF-8 round trip",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B04": {
+      "title": "Structured clone",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B05": {
+      "title": "Stable array sort",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B06": {
+      "title": "URL search parameter decoding",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B07": {
+      "title": "CSS Grid sizing",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B08": {
+      "title": "Canvas 2D solid pixel",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B09": {
+      "title": "OffscreenCanvas 2D solid pixel",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B10": {
+      "title": "Web Crypto SHA-256 test vector",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B11": {
+      "title": "Dedicated worker message",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B12": {
+      "title": "Same-origin JSON fetch",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B13": {
+      "title": "Fresh-profile local storage",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B14": {
+      "title": "IndexedDB read and write",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B15": {
+      "title": "Explicit locale number format",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    },
+    "B16": {
+      "title": "WebAssembly empty module validation",
+      "observations": [
+        {
+          "browser": "firefox",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "firefox",
+          "run": 2,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 1,
+          "status": "pass"
+        },
+        {
+          "browser": "epiphany",
+          "run": 2,
+          "status": "pass"
+        }
+      ],
+      "same_status_in_observed_runs": true
+    }
+  },
+  "verified_environment_context": {
+    "windows_caption": "Microsoft Windows 11 Home",
+    "windows_nt_build": "26300",
+    "firefox_file_version": "161.0",
+    "firefox_signature": "Valid",
+    "firefox_signer": "Mozilla Corporation",
+    "ubuntu_release": "Ubuntu 26.04.1 LTS on WSL2",
+    "ubuntu_packages": [
+      "dbus-x11\t1.16.2-2ubuntu4",
+      "epiphany-browser\t49.2-3ubuntu1",
+      "libwebkitgtk-6.0-4:amd64\t2.52.6-0ubuntu0.26.04.2",
+      "xauth\t1:1.1.2-1.1build1",
+      "xvfb\t2:21.1.22-1ubuntu1.3"
+    ],
+    "isolation": "Fresh profiles, loopback-only test fixture and separate virtual display/session for Epiphany",
+    "comparison_limit": "Windows and Linux environments differ. No performance, GPU or console equivalence comparison.",
+    "launcher_recovery": "Early Epiphany attempts failed because --private-instance and --profile are mutually exclusive; dedicated --profile then worked.",
+    "ubuntu_warnings": [
+      "Secret service unavailable in isolated session",
+      "EGL render-device access denied; hardware acceleration was not verified"
+    ]
+  }
+}

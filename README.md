@@ -320,3 +320,8 @@ The authors and contributors make no guarantee that any vulnerability is exploit
 **PS5 Firmware 14.22 — Security Research Initiative**
 
 *Independent research. Open collaboration. Evidence-driven development.*
+
+
+## Research update — December 1, 2026 (Phases 22–28)
+
+A new [research publication candidate](docs/research-2026-12-01/README.md) documents evidence recovery, laboratory validation, Remote Play restoration, retail firmware 14.22 browser observations, and a documentary audit. The retail browser displayed HTML5 compatibility scores of 338/555 and 363/588 in separate benchmarks. The supplied desktop summary recorded 64/64 successful checks, but no identical desktop–retail fixture comparison was performed. The evidence does not establish a new retail vulnerability or working jailbreak. Historical evidence gaps and source-to-binary mapping remain unresolved.
