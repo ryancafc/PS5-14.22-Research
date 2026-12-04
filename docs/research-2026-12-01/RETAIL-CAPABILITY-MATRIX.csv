@@ -1,0 +1,24 @@
+feature,result,evidence_class,original_evidence
+Firmware,26.07-14.22.00.00-00.00.00.0.1,Observed in console menu,PS5-System.jpg
+Remote Play,Connected,Observed screen and operator log,PS5-Baseline.jpg; PS5-System.jpg
+Automatic update download,Off,Observed in settings,PS5-UpdateSettings.jpg
+Automatic update installation,Off,Observed in settings,PS5-UpdateSettings.jpg
+Cookies,Enabled,Observed in settings,01-BrowserSettings.jpg
+JavaScript setting,Enabled,Observed in settings,01-BrowserSettings.jpg
+Prevent cross-site tracking,Enabled,Observed in settings,01-BrowserSettings.jpg
+Guide browser,Third-party landing page shown,Official Sony page not verified,02-UsersGuide.jpg
+External HTML,Rendered multilingual text and link,Screenshot after operator navigation,03-HTML-Baseline.jpg
+Legacy HTML5Test,338/555,Benchmark-reported,04-HTML5-Compatibility.jpg
+HTML5Test.co,363/588,Benchmark-reported,05-Modern-HTML5.jpg
+2D graphics,24/25,Benchmark category score,06.1-MissingFeatures.jpg
+WebGL and WebGL 2,No,Benchmark-reported; not a binary-level conclusion,06.1-MissingFeatures.jpg
+WebGPU,No,Benchmark-reported,06.1-MissingFeatures.jpg
+Offscreen Canvas API,No,Benchmark-reported; category score is 2/3,06-MissingFeatures(1).jpg
+WebAssembly,No,Benchmark-reported,06.2-MissingFeatures.jpg
+WebRTC,No,Benchmark-reported,06-MissingFeatures(1).jpg
+IndexedDB,No,Benchmark-reported,06-MissingFeatures(1).jpg
+Service Workers,No,Benchmark-reported,06-MissingFeatures(1).jpg
+Web Audio API,No,Benchmark-reported,06-MissingFeatures.jpg
+Web Bluetooth and Web USB,No,Benchmark-reported,06.1-MissingFeatures.jpg
+Security category,26/32,Compatibility score only; not a security assessment,06.2-MissingFeatures.jpg; 06-MissingFeatures(2).jpg
+Console model,CFI-1116A,Operator-supplied; not established by screenshot,Operator report
